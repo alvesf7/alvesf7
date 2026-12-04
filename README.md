@@ -1,4 +1,4 @@
-# Hi, I'm Felipe 👋
+# Hi, I'm Felipe! 👋
 
 Recent RPI grad (B.S. Information Technology & Web Science, 2026) who likes building software and working directly with the people who use it.
 
